@@ -113,7 +113,7 @@ dependencies = [
     # database reused across runs therefore carries state from earlier ones,
     # and failures that pass in isolation are that, not the engine — which
     # is how a move to 2.31 was once wrongly blamed for two of them.
-    "dbos>=3.4,<3.6",
+    "dbos>=3.4,<3.9",
 ]
 
 [project.optional-dependencies]
@@ -131,8 +131,8 @@ dev = [
     # formatted. It used to be pinned only in the workflow, with the Makefile
     # calling bare `ruff` on the assumption it was "commonly installed globally"
     # — which made agreement a coincidence rather than a property.
-    "mypy==2.4.1",
-    "ruff==0.17.5",
+    "mypy==2.5.0",
+    "ruff==0.17.8",
 ]
 
 [tool.hatch.build.targets.wheel]
